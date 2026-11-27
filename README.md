@@ -1,6 +1,6 @@
 # 📘 PROJEKT: TenderOS
 
-**Status:** 🚀 KICK-OFF  
+**Status:** Plan projektu z grudnia 2025 r. To repozytorium zawiera opis koncepcji, nie aplikację ani ofertę sprzedaży.
 **Wersja:** 1.0 (Final Strategy)  
 **Zespół:** Szymon (Lider/AI), Bartek (Frontend), Dominik (Backend), Franciszek (DevOps)  
 
@@ -16,11 +16,11 @@ Nie tworzymy kolejnego skomplikowanego systemu ERP. Tworzymy **inteligentną nak
 
 ## 💡 2. DIAGNOZA BIZNESOWA (Dlaczego to się spina?)
 
-Na rynku jest ogromna luka. Polskie małe firmy (MŚP) wciąż siedzą w Excelu i papierach, podczas gdy świat wymusza na nich pełną cyfryzację. Zbliżają się do nich dwie potężne zmiany, na które kompletnie nie są gotowe:
+Plan zakładał dwa zadania dla małej firmy: ocenę dokumentacji przetargowej i sprawdzenie faktury przed wysyłką.
 
-1. **Szansa: Cyfryzacja zamówień publicznych (Pieniądze leżą na stole, ale pod stertą śmieci)** Państwo przeniosło wszystkie przetargi do sieci (_ezamowienia.gov.pl_). Teoretycznie to świetnie, bo każdy ma dostęp do miliardowych budżetów. W praktyce to koszmar: codziennie pojawiają się tysiące nowych dokumentów. Mała firma budowlana czy IT (2-3 osoby) nie ma czasu ani ludzi, żeby codziennie czytać 500 stron prawniczego bełkotu w PDF-ach. Przez to albo w ogóle nie startują (tracą zarobek), albo startują w ciemno i wpadają na miny (ukryte kary umowne), które zniszczą im biznes. Potrzebują kogoś (AI), kto przeczyta to za nich w sekundę i powie gdzie jest problem, a gdzie szansa.
+1. **Zamówienia publiczne.** Na [platformie e-Zamówienia](https://ezamowienia.gov.pl/pl/) można wyszukać postępowanie i dotrzeć do jego dokumentacji. Pomysł na moduł Hunter polegał na wskazywaniu wymagań i warunków umowy wraz z miejscem, w którym zapisano je w dokumencie.
 
-2. **Zagrożenie: Obowiązkowy KSeF w 2026 (Wielki Brat patrzy na każdą fakturę)** Od 2026 roku każda faktura, zanim trafi do kontrahenta, musi przejść przez serwery Ministerstwa Finansów. Przedsiębiorcy są przerażeni, bo każda pomyłka może zablokować wystawienie faktury, a więc odciąć im dopływ gotówki. Boją się, że ich stare programy do fakturowania "nie dogadają się" z systemem rządowym, co skończy się karami i paraliżem firmy. Szukają prostego "strażnika", który dopilnuje, żeby w papierach był porządek, zanim wyślą je do skarbówki.
+2. **Faktury w KSeF.** Wymóg wystawienia faktury w KSeF zależy od sytuacji podatnika i rodzaju transakcji. Ministerstwo Finansów opisuje [zakres obowiązku i wyjątki](https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/). W planowanym module Guard użytkownik miał sprawdzić dane faktury przed jej wysłaniem.
 
 Nasz Model Biznesowy (The Moat):
 
@@ -33,7 +33,7 @@ Nasz Model Biznesowy (The Moat):
 
 ## 🧩 3. ARCHITEKTURA PRODUKTU (Trzy Filary)
 
-System składa się z trzech części. Klient może kupić jedną, dwie lub wszystkie.
+Plan dzielił produkt na trzy moduły, które miały działać osobno lub razem.
 
 ### 🔫 FILAR 1: MODUŁ "HUNTER" (Radar Przetargowy)
 *To jest nasz "Koń Trojański". Od tego zaczynamy.*
