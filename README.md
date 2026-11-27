@@ -1,6 +1,6 @@
 # 📘 PROJEKT: TenderOS
 
-**Status:** Plan projektu z grudnia 2025 r. To repozytorium zawiera opis koncepcji, nie aplikację ani ofertę sprzedaży.
+**Status:** Plan projektu z grudnia 2025 r. W repozytorium Forge-ops znajduje się opis koncepcji TenderOS, nie aplikacja ani oferta sprzedaży.
 **Wersja:** 1.0 (Final Strategy)  
 **Zespół:** Szymon (Lider/AI), Bartek (Frontend), Dominik (Backend), Franciszek (DevOps)  
 
@@ -122,10 +122,10 @@ Wybieramy technologie, które pozwalają na szybki rozwój, bezpieczeństwo typ�
 
 ## 🤝 6. ZASADY WSPÓŁPRACY (GitHub Flow)
 
-### Repozytorium
-* **Repo:** Prywatne, GitHub.
-* **Maintainer:** Szymon (zatwierdza wszystkie zmiany).
-* **Branch Protection:** Włączone na `main` — nikt nie pushuje bezpośrednio.
+### Plan pracy nad kodem aplikacji
+* Kod aplikacji ma trafić do prywatnego repozytorium na GitHubie.
+* Szymon ma zatwierdzać zmiany przed scaleniem.
+* Plan zakłada ochronę gałęzi `main` przed bezpośrednim zapisem.
 
 ### Proces pracy
 1. Tworzysz branch od `main` (np. `feature/scraper-ezamowienia`)
