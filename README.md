@@ -1,3 +1,5 @@
+<div lang="pl">
+
 # 📘 PROJEKT: TenderOS
 
 **Status:** Plan projektu z grudnia 2025 r. W repozytorium Forge-ops znajduje się opis koncepcji TenderOS, nie aplikacja ani oferta sprzedaży.
@@ -217,3 +219,5 @@ Wybieramy technologie, które pozwalają na szybki rozwój, bezpieczeństwo typ�
 
 Mamy plan, mamy stack, mamy podział ról. Rynek czeka (KSeF i Przetargi nie znikną).
 Zaczynamy od **Tygodnia 1**.
+
+</div>
