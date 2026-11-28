@@ -47,7 +47,7 @@ Plan dzielił produkt na trzy moduły, które miały działać osobno lub razem.
 * **Wartość dla klienta:** Ochrona przed wtopą finansową i oszczędność tygodni pracy działu handlowego.
 
 ### 🛡️ FILAR 2: MODUŁ "GUARD" (KSeF / Asystent Biurowy)
-*🔒 FAZA 2 — Rozwijamy PO ukończeniu Huntera (ok. miesiąc 3)*
+*Faza 2: po ukończeniu Huntera (około trzeciego miesiąca).*
 
 * **Problem:** Ręczne przepisywanie faktur, pilnowanie terminów płatności, strach przed KSeF.
 * **Rozwiązanie:**
@@ -55,7 +55,7 @@ Plan dzielił produkt na trzy moduły, które miały działać osobno lub razem.
     * **Anomaly Detection:** System alarmuje: *"Hej, ta faktura za prąd jest 3x wyższa niż zwykle. Sprawdzić to?"*.
 * **Wartość dla klienta:** Automatyzacja nudnej pracy i bezpieczeństwo skarbowe.
 
-> ⚠️ **Na razie parkujemy ten moduł.** Najpierw musimy dowieźć Huntera i zdobyć pierwszych klientów. Guard będzie naturalnym rozszerzeniem, gdy klienci już będą.
+> **W planie moduł Guard odłożono na później.** Jego rozwój miał się zacząć po ukończeniu Huntera i zdobyciu pierwszych klientów.
 
 ### 💬 FILAR 3: CORE CHAT & WORKSPACE (Mózg)
 *To jest interfejs i pamięć firmy.*
